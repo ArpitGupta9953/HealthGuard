@@ -1,66 +1,135 @@
-# OutbreakSense - Disease and Outbreak Prediction System
+# 🛡️ HealthGuard AI — ML Based Disease Risk & Recommendation System
 
-A comprehensive web application that combines disease prediction and outbreak risk assessment using machine learning models.
+> **ES-452 | Minor Project | B.Tech Computer Science**
+
+A smart, web-based healthcare assistant that predicts disease risk using Machine Learning and provides personalized health recommendations based on the user's medical parameters.
+
+---
 
 ## 🌐 Live Demo
-Visit the deployed application: [OutbreakSense](https://outbreaksense-diseasepredictor.streamlit.app/)
+🔗 [Click here to view the deployed app](https://share.streamlit.io)
+
+---
+
+## 👤 Developer
+| Field | Details |
+|---|---|
+| **Name** | Ashwani Kumar |
+| **Roll No** | 06514803122 |
+| **Subject** | ES-452 – Minor Project |
+
+---
 
 ## 🚀 Features
 
-### Disease Prediction
-- **Diabetes Prediction**: Predict diabetes risk based on various health parameters
-- **Heart Disease Prediction**: Assess heart disease risk using medical indicators
-- **Parkinson's Disease Prediction**: Analyze voice parameters to predict Parkinson's disease
+- 🩸 **Diabetes Risk Assessment** — Predict diabetes risk using clinical parameters
+- ❤️ **Heart Disease Risk Assessment** — Assess cardiac risk using medical indicators
+- 🧠 **Parkinson's Disease Risk Assessment** — Analyze voice biomarkers to detect Parkinson's risk
+- 🔴🟡🟢 **Risk Level Classification** — High / Medium / Low risk based on prediction probability
+- 💡 **Personalized Health Recommendations** — Tailored suggestions based on risk level
+- 📊 **Probability Score** — Shows exact disease probability percentage
 
-### Outbreak Prediction
-- Risk assessment for disease outbreaks in specific regions
-- Population-based analysis
-- Customizable threshold settings
+---
 
 ## 🛠️ Technologies Used
-- Python
-- Streamlit
-- Machine Learning (Scikit-learn)
-- Pickle (for model serialization)
 
-## 📋 Prerequisites
-- Python 3.x
-- Required Python packages (install using `pip install -r requirements.txt`)
+| Technology | Purpose |
+|---|---|
+| Python 3.x | Core programming language |
+| Streamlit | Web application framework |
+| Scikit-learn | Machine Learning models |
+| Pickle | Pre-trained model loading |
+| Pandas & NumPy | Data handling |
 
-## 🔧 Installation
+---
 
-1. Clone the repository:
-```bash
-git clone https://github.com/29Krishna/OutbreakSense-diseasePredictor
-cd OutbreakSense-diseasePredictor
+## 🤖 ML Models Used
+
+| Disease | Algorithm | Dataset |
+|---|---|---|
+| Diabetes | Random Forest Classifier | Pima Indians Diabetes Dataset |
+| Heart Disease | Logistic Regression | Cleveland Heart Disease Dataset |
+| Parkinson's | Decision Tree Classifier | UCI Parkinson's Dataset |
+
+---
+
+## ⚙️ How Risk Classification Works
+
+```
+Prediction Probability > 0.70  →  🔴 High Risk
+Prediction Probability > 0.40  →  🟡 Medium Risk
+Prediction Probability ≤ 0.40  →  🟢 Low Risk
 ```
 
-2. Install required packages:
+---
+
+## 🔧 Installation & Setup
+
+### 1. Clone the repository
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/YOUR_USERNAME/HealthGuardAI.git
+cd HealthGuardAI
 ```
 
-3. Run the application:
+### 2. Install required packages
 ```bash
-streamlit run web.py
+pip install streamlit scikit-learn
 ```
 
-## 📊 Models
-The application uses pre-trained models for:
-- Diabetes prediction
-- Heart disease prediction
-- Parkinson's disease prediction
+### 3. Run the application
+```bash
+python -m streamlit run web.py
+```
 
-## 🤝 Contributing
-Contributions are welcome! Please feel free to submit a Pull Request.
+### 4. Open in browser
+```
+http://localhost:8501
+```
 
-## 📝 License
-This project is licensed under the MIT License - see the LICENSE file for details.
+---
 
-## 👤 Contact
-- **Name**: Krishna
-- **Email**: krishnagupta2380@gmail.com
+## 📁 Project Structure
+
+```
+HealthGuardAI/
+│
+├── web.py                  # Main Streamlit application
+├── requirements.txt        # Python dependencies
+├── README.md               # Project documentation
+│
+├── saved-models/           # Pre-trained ML models
+│   ├── diabetes_model.sav
+│   ├── hearts_model.sav
+│   ├── parkinsons_model.sav
+│   ├── diabetes.ipynb
+│   ├── hearts.ipynb
+│   └── parkinsons.ipynb
+│
+└── datasets/               # Training datasets
+    ├── diabetes.csv
+    ├── heart.csv
+    └── parkinsons.csv
+```
+
+---
+
+## 💡 Recommendation System
+
+| Risk Level | Recommendations |
+|---|---|
+| 🔴 High Risk | Immediate doctor consultation, strict diet, medication |
+| 🟡 Medium Risk | Doctor appointment, diet improvement, regular exercise |
+| 🟢 Low Risk | Maintain healthy lifestyle, annual check-ups |
+
+---
+
+## ⚠️ Disclaimer
+This application is for **educational and informational purposes only**. It is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare provider.
+
+---
 
 ## 🙏 Acknowledgments
-- Thanks to all contributors who have helped shape this project
-- Special thanks to the open-source community for the tools and libraries used in this project 
+- UCI Machine Learning Repository for datasets
+- Streamlit for the web framework
+- Scikit-learn for ML tools
+- Open-source community for support and libraries
